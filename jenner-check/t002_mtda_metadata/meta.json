@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_mtda_metadata",
+  "source_file": "Metadata/MTDA_saraob.sas",
+  "source_blob_sha": "573259e67d21e23f4a396badb097547281ec81c2",
+  "source_commit": "ddd83bca23719010c98fea1ca0bf44fedd3346f7",
+  "notes": "Four metadata-introspection macros (%dsexists using EXIST/OPEN/ATTRN, %carsnum branching on VTYPE + distinct-value count, %carlabel/%carlabel2 using VARTYPE/VARNUM/VARLABEL) against bios511.cars2011; mocked cars2011 as a small WORK table with the same MAKE/RELIABILITY/SEATING columns (cars2012 intentionally left undefined, since Question 1 tests EXIST() against a missing dataset), swapped ODS PDF for the default listing. All four macro definitions and metadata-function calls unmodified."
+}

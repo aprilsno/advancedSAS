@@ -1,0 +1,21 @@
+                       1a. Number of ICU stays and total number of days spent in ICU per subject
+
+subject_id  Number of ICU stays  Total number of days in ICU
+----------  -------------------  ---------------------------
+     10003                    3                         12.5
+     10001                    2                          4.7
+     10005                    2                         17.9
+     10007                    2                         18.7
+     10002                    1                          8.7
+     10004                    1                          0.9
+     10006                    1                          2.8
+     10008                    1                          1.1
+     10009                    1                         22.7
+     10010                    1                          4.9
+                       1b. Number of ICU stays and total number of days spent in ICU per subject
+                                      for subjects with >2 stays or >20 total days
+
+subject_id  Number of ICU stays  Total number of days in ICU
+----------  -------------------  ---------------------------
+     10003                    3                         12.5
+     10009                    1                         22.7

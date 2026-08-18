@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T17:24:23.864718Z",
+  "_captured_run_id": "r_8d34bc7b0a2c4450a6808280a2e0db2b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA patients",
+    "NOTE: Processing inline DATALINES (10 lines)",
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: Wrote patients (10 rows, 4 columns).",
+    "NOTE: PROC FORMAT library=WORK"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sqla1_mimic_patients",
+  "source_file": "PROC SQL/SQLA1.sas",
+  "source_blob_sha": "f68374c0702c3138207c2af4db593c21630ea064",
+  "source_commit": "ddd83bca23719010c98fea1ca0bf44fedd3346f7",
+  "notes": "Eight PROC SQL queries (SELECT, CALCULATED, ORDER BY, CREATE TABLE) against mimic.patients; replaced with a small fully-synthetic patients table of the same columns (no real MIMIC patient data used), swapped ODS PDF for the default listing. All SQL logic unmodified."
+}

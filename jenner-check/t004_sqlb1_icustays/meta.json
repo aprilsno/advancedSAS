@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sqlb1_icustays",
+  "source_file": "PROC SQL/SQLB1.sas",
+  "source_blob_sha": "5edf5d29c2d5982c18ea0c2a9170de09aafdecfc",
+  "source_commit": "ddd83bca23719010c98fea1ca0bf44fedd3346f7",
+  "notes": "PROC SQL GROUP BY / HAVING report of ICU stays per subject against mimic.icustays; replaced with a small fully-synthetic icustays table of the same columns (no real MIMIC patient data used), swapped ODS PDF for the default listing. Both SQL queries unmodified."
+}

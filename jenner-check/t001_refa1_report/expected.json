@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T17:24:23.837796Z",
+  "_captured_run_id": "r_a45b3e7f2d7641fab5c843b90253cfc9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA dr_669",
+    "NOTE: Processing inline DATALINES (16 lines)",
+    "NOTE: Read 16 rows from DATALINES.",
+    "NOTE: Wrote dr_669 (16 rows, 2 columns).",
+    "NOTE: PROC FORMAT library=WORK"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

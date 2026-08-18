@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option MERGENOBY changed to WARN.
+NOTE: Option VARINITCHK changed to WARN.
+NOTE: DATA patients
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote patients (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $gender defined (2 ranges).
+NOTE: PROC SQL 
+
+NOTE: Table HIGH_AGE created.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to 1h. Subject ID, gender (formatted), and age at death >=80 and <120 by subject ID.
+NOTE: PROC PRINT data=high_age
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables

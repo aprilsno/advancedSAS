@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T17:24:23.891397Z",
+  "_captured_run_id": "r_d19dbd980cfa4a519ba7d2b86d11416b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA omra_669",
+    "NOTE: Processing inline DATALINES (15 lines)",
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: Wrote omra_669 (15 rows, 1 columns).",
+    "NOTE: DATA checkRegEx"
+  ],
+  "log_does_not_contain": [
+    "NOTE: ERROR",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
