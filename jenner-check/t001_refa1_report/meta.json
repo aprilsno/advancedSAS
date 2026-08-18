@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_refa1_report",
+  "source_file": "SAS Refresher/REFA1_saraob.sas",
+  "source_blob_sha": "2ab8ec5e5c6b29f631cc804451ff5f2171d48d8b",
+  "source_commit": "ddd83bca23719010c98fea1ca0bf44fedd3346f7",
+  "notes": "PROC REPORT cross-tab of treatment group by clinical site; mocked mets.dr_669 (PSITE/TRT) as inline datalines in place of the course shared-drive LIBNAME, swapped ODS PDF for the default listing. PROC FORMAT and PROC REPORT logic unmodified."
+}

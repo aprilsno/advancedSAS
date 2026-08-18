@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_rpta_cars_report",
+  "source_file": "PROC REPORT/RPTA_saraob.sas",
+  "source_blob_sha": "89e8cfa16929a4978884aac4b5c0d2d0d170b082",
+  "source_commit": "ddd83bca23719010c98fea1ca0bf44fedd3346f7",
+  "notes": "Four PROC REPORT tables (grouped means, COMPUTE blocks, CALL DEFINE row/column styling) against bios.cars2011; mocked cars2011 with a small inline sample covering Germany/Japan/USA and Hatchback/SUV/Sedan types referenced by the WHERE clauses, swapped ODS PDF for the default listing. All four PROC REPORT steps unmodified."
+}

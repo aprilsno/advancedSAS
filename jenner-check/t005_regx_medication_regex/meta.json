@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_regx_medication_regex",
+  "source_file": "Regular expressions/REGX.sas",
+  "source_blob_sha": "128399fed639a413091d9dda6ae95d9969addb9e",
+  "source_commit": "ddd83bca23719010c98fea1ca0bf44fedd3346f7",
+  "notes": "The %regexmacro macro (PRXPARSE/PRXMATCH) applied to a representative subset of the original 15 regex questions against mets.omra_669 medication names; mocked omra_669 with an inline sample of medication-name strings chosen to exercise the same patterns (ASPIRIN variants, TRAZODONE-style typos, dosage-in-MG strings), swapped ODS PDF for the default listing. Macro definition and PRX logic unmodified."
+}

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T17:24:23.904591Z",
+  "_captured_run_id": "r_6fd2b797fb2f4c289a47f4ac6f679964",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA cars2011",
+    "NOTE: Processing inline DATALINES (15 lines)",
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: Wrote cars2011 (15 rows, 11 columns).",
+    "NOTE: PROC REPORT data=cars2011"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

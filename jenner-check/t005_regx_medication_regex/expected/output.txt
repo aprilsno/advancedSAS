@@ -1,0 +1,65 @@
+                                                       Question 1
+                                               Medication matches ASPIRIN
+
+
+  Obs                omra1
+-----  -------------------
+    1  ASPIRIN
+    2  ASPIRIN 325MG DAILY
+
+                                                       Question 2
+                                              Medication matches ASPI?RIN
+
+
+  Obs                omra1
+-----  -------------------
+    1  ASPIRIN
+    2  ASPRIN
+    3  ASPIRIN 325MG DAILY
+
+                                                       Question 4
+                                               Medication matches RO..REM
+
+
+  Obs    omra1
+-----  -------
+    1  ROTOREM
+
+                                                       Question 6
+                                              Medication matches TRAZ.DONE
+
+
+  Obs           omra1
+-----  --------------
+    1  TRAZODONE
+    2  TRAZIDONE 50MG
+
+                                                       Question 7
+                                                Medication matches PRIL$
+
+
+  Obs       omra1
+-----  ----------
+    1  LISINOPRIL
+
+                                                       Question 9
+                                               Medication matches \d.*MG
+
+
+  Obs                omra1
+-----  -------------------
+    1  ASPIRIN 325MG DAILY
+    2  TRAZIDONE 50MG
+    3  METFORMIN 500MG BID
+    4  OMEPRAZOLE 20MG
+    5  FUROSEMIDE 40MG
+
+        Question 15. Find all medication values that include dosage information in MG and whose dosage is >=100
+                                             Medication matches \d{3,}.*MG
+
+
+  Obs                omra1
+-----  -------------------
+    1  ASPIRIN 325MG DAILY
+    2  METFORMIN 500MG BID
+

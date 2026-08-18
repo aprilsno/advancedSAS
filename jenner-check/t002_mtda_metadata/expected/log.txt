@@ -1,0 +1,132 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option MERGENOBY changed to WARN.
+NOTE: Option VARINITCHK changed to WARN.
+NOTE: DATA cars2011
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote cars2011 (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(DSEXISTS):   DATA _null_;
+MPRINT(DSEXISTS):   PUT "Data set cars2012 does not exist.";
+MPRINT(DSEXISTS):   RUN;
+Data set cars2011 exists and has 8 observations.
+NOTE: DATA _null_
+
+Data set cars2012 does not exist.
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable COUNT =        8
+NOTE: PROC SQL statement used.
+NOTE: DATA cars
+
+
+NOTE: Read 8 rows from cars2011.
+NOTE: Wrote cars (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(CARSNUM):   data _null;
+MPRINT(CARSNUM):   PUT "make is a character variable.";
+MPRINT(CARSNUM):   run;
+NOTE: DATA _null
+
+make is a character variable.
+
+NOTE: Wrote _null (1 rows, 0 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable COUNT =        4
+NOTE: PROC SQL statement used.
+NOTE: DATA cars
+
+
+NOTE: Read 8 rows from cars2011.
+NOTE: Wrote cars (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(CARSNUM):   proc freq data = cars2011;
+MPRINT(CARSNUM):   tables reliability / missing;
+MPRINT(CARSNUM):   run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable COUNT =        3
+NOTE: PROC SQL statement used.
+NOTE: DATA cars
+
+
+NOTE: Read 8 rows from cars2011.
+NOTE: Wrote cars (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(CARSNUM):   proc freq data = cars2011;
+MPRINT(CARSNUM):   tables seating / missing;
+MPRINT(CARSNUM):   run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Character variable make is labeled make
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Numeric variable reliability is labeled reliability
+MPRINT(CARLABEL2):   data _null_;
+MPRINT(CARLABEL2):   dsid=open('cars2011');
+MPRINT(CARLABEL2):   vartype=vartype(dsid,varnum(dsid,"make"));
+MPRINT(CARLABEL2):   if vartype = 'C' then vartype = 'Character';
+MPRINT(CARLABEL2):   else if vartype = 'N' then vartype = 'Numeric';
+MPRINT(CARLABEL2):   call symputx('vartype',vartype);
+MPRINT(CARLABEL2):   varlabel=varlabel(dsid,varnum(dsid,"make"));
+MPRINT(CARLABEL2):   call symputx('varlabel',varlabel);
+MPRINT(CARLABEL2):   file print;
+MPRINT(CARLABEL2):   sentence = " variable make is labeled ";
+MPRINT(CARLABEL2):   PUT sentence;
+MPRINT(CARLABEL2):   rc = CLOSE(dsid);
+MPRINT(CARLABEL2):   run;
+NOTE: DATA _null_
+
+NOTE: DATA _null_ completed. Output written to FILE PRINT
+MPRINT(CARLABEL2):   data _null_;
+MPRINT(CARLABEL2):   dsid=open('cars2011');
+MPRINT(CARLABEL2):   vartype=vartype(dsid,varnum(dsid,"reliability"));
+MPRINT(CARLABEL2):   if vartype = 'C' then vartype = 'Character';
+MPRINT(CARLABEL2):   else if vartype = 'N' then vartype = 'Numeric';
+MPRINT(CARLABEL2):   call symputx('vartype',vartype);
+MPRINT(CARLABEL2):   varlabel=varlabel(dsid,varnum(dsid,"reliability"));
+MPRINT(CARLABEL2):   call symputx('varlabel',varlabel);
+MPRINT(CARLABEL2):   file print;
+MPRINT(CARLABEL2):   sentence = " variable reliability is labeled ";
+MPRINT(CARLABEL2):   PUT sentence;
+MPRINT(CARLABEL2):   rc = CLOSE(dsid);
+MPRINT(CARLABEL2):   run;
+NOTE: DATA _null_
+
+NOTE: DATA _null_ completed. Output written to FILE PRINT

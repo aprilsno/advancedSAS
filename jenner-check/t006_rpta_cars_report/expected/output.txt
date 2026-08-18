@@ -1,0 +1,53 @@
+                          Table 1. Comparison of Car Characteristics across Various Countries
+
+                                                                 Mean
+                                                         Number  Reliability  Satisfaction
+                              Country                      of     (lower is    (lower is
+                              of Origin   N  Base Price  Seats     better)      better)
+                              Germany     5  $37,600.00   5.0        3.2          2.8     
+                              Japan       5  $21,900.00   5.0        5.0          4.6     
+                              USA         5  $26,000.00   6.0        3.0          3.0
+                                 Table 2. Average MPG of Cars from Different Countries
+                                                            
+                                  (average MPG = average of city MPG and highway MPG)
+
+                                                       Country
+                                                       of Origin
+                                                       Germany   
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                       Japan     
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                       USA
+                                 Table 3. Average MPG by Car Type and Country of Origin
+                                                            
+
+                                         Type of     Country      City  Highway
+                                         Car         of Origin     MPG      MPG
+                                         Hatchback   Germany      24.0     32.0
+                                                     Japan        27.0     34.0
+                                                     USA          26.0     36.0
+                                         Hatchback                25.7     34.0
+                                         SUV         Germany      15.5     21.0
+                                                     Japan        22.0     28.5
+                                                     USA          16.0     22.0
+                                         SUV                      17.8     23.8
+                                         Sedan       Germany      19.0     27.5
+                                                     Japan        24.0     34.0
+                                                     USA          22.0     32.0
+                                         Sedan                    21.7     31.2
+                               Table 4. German SUVs Available in the United States, 2011
+                                                            
+
+                                                       MPG                       Quality
+                                                                                              Maintenance
+                                                                 Reliability:  Satisfaction:     cost:
+                                                                    1=more        1=more        1=less
+              make          model                 City  Highway     5=less        5=less        5=more
+              BMW           X5                     16     22          3              2             3     
+              Porsche       Cayenne                15     20          2              2             4

@@ -1,0 +1,229 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option MERGENOBY changed to WARN.
+NOTE: Option VARINITCHK changed to WARN.
+NOTE: DATA omra_669
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote omra_669 (15 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(REGEXMACRO):   data checkRegEx;
+MPRINT(REGEXMACRO):   set omra_669;
+MPRINT(REGEXMACRO):   retain testRegEx;
+MPRINT(REGEXMACRO):   if _N_=1 then do;
+MPRINT(REGEXMACRO):   testRegEx = prxparse("/ASPIRIN/");
+MPRINT(REGEXMACRO):   if missing(testRegEx)then do;
+MPRINT(REGEXMACRO):   putlog 'ERROR: regex is malformed';
+MPRINT(REGEXMACRO):   stop;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   if prxmatch(testRegEx, strip(omra1));
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title1 "Question 1";
+MPRINT(REGEXMACRO):   title2 "Medication matches ASPIRIN";
+MPRINT(REGEXMACRO):   proc print data=checkRegEx;
+MPRINT(REGEXMACRO):   var omra1;
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title;
+MPRINT(REGEXMACRO):   data checkRegEx;
+MPRINT(REGEXMACRO):   set omra_669;
+MPRINT(REGEXMACRO):   retain testRegEx;
+MPRINT(REGEXMACRO):   if _N_=1 then do;
+MPRINT(REGEXMACRO):   testRegEx = prxparse("/ASPI?RIN/");
+MPRINT(REGEXMACRO):   if missing(testRegEx)then do;
+MPRINT(REGEXMACRO):   putlog 'ERROR: regex is malformed';
+MPRINT(REGEXMACRO):   stop;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   if prxmatch(testRegEx, strip(omra1));
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title1 "Question 2";
+MPRINT(REGEXMACRO):   title2 "Medication matches ASPI?RIN";
+MPRINT(REGEXMACRO):   proc print data=checkRegEx;
+MPRINT(REGEXMACRO):   var omra1;
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title;
+MPRINT(REGEXMACRO):   data checkRegEx;
+MPRINT(REGEXMACRO):   set omra_669;
+MPRINT(REGEXMACRO):   retain testRegEx;
+MPRINT(REGEXMACRO):   if _N_=1 then do;
+MPRINT(REGEXMACRO):   testRegEx = prxparse("/RO..REM/");
+MPRINT(REGEXMACRO):   if missing(testRegEx)then do;
+MPRINT(REGEXMACRO):   putlog 'ERROR: regex is malformed';
+MPRINT(REGEXMACRO):   stop;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   if prxmatch(testRegEx, strip(omra1));
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title1 "Question 4";
+MPRINT(REGEXMACRO):   title2 "Medication matches RO..REM";
+MPRINT(REGEXMACRO):   proc print data=checkRegEx;
+MPRINT(REGEXMACRO):   var omra1;
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title;
+MPRINT(REGEXMACRO):   data checkRegEx;
+MPRINT(REGEXMACRO):   set omra_669;
+MPRINT(REGEXMACRO):   retain testRegEx;
+MPRINT(REGEXMACRO):   if _N_=1 then do;
+MPRINT(REGEXMACRO):   testRegEx = prxparse("/TRAZ.DONE/");
+MPRINT(REGEXMACRO):   if missing(testRegEx)then do;
+MPRINT(REGEXMACRO):   putlog 'ERROR: regex is malformed';
+MPRINT(REGEXMACRO):   stop;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   if prxmatch(testRegEx, strip(omra1));
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title1 "Question 6";
+MPRINT(REGEXMACRO):   title2 "Medication matches TRAZ.DONE";
+MPRINT(REGEXMACRO):   proc print data=checkRegEx;
+MPRINT(REGEXMACRO):   var omra1;
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title;
+MPRINT(REGEXMACRO):   data checkRegEx;
+MPRINT(REGEXMACRO):   set omra_669;
+MPRINT(REGEXMACRO):   retain testRegEx;
+MPRINT(REGEXMACRO):   if _N_=1 then do;
+MPRINT(REGEXMACRO):   testRegEx = prxparse("/PRIL$/");
+MPRINT(REGEXMACRO):   if missing(testRegEx)then do;
+MPRINT(REGEXMACRO):   putlog 'ERROR: regex is malformed';
+MPRINT(REGEXMACRO):   stop;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   if prxmatch(testRegEx, strip(omra1));
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title1 "Question 7";
+MPRINT(REGEXMACRO):   title2 "Medication matches PRIL$";
+MPRINT(REGEXMACRO):   proc print data=checkRegEx;
+MPRINT(REGEXMACRO):   var omra1;
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title;
+MPRINT(REGEXMACRO):   data checkRegEx;
+MPRINT(REGEXMACRO):   set omra_669;
+MPRINT(REGEXMACRO):   retain testRegEx;
+MPRINT(REGEXMACRO):   if _N_=1 then do;
+MPRINT(REGEXMACRO):   testRegEx = prxparse("/\d.*MG/");
+MPRINT(REGEXMACRO):   if missing(testRegEx)then do;
+MPRINT(REGEXMACRO):   putlog 'ERROR: regex is malformed';
+MPRINT(REGEXMACRO):   stop;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   if prxmatch(testRegEx, strip(omra1));
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title1 "Question 9";
+MPRINT(REGEXMACRO):   title2 "Medication matches \d.*MG";
+MPRINT(REGEXMACRO):   proc print data=checkRegEx;
+MPRINT(REGEXMACRO):   var omra1;
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title;
+NOTE: DATA checkRegEx
+
+
+NOTE: Read 15 rows from omra_669.
+NOTE: Wrote checkRegEx (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Question 1.
+NOTE: Option TITLE2 changed to Medication matches ASPIRIN.
+NOTE: PROC PRINT data=checkRegEx
+
+NOTE: PROC PRINT completed: 2 observations printed, 1 variables
+NOTE: DATA checkRegEx
+
+
+NOTE: Read 15 rows from omra_669.
+NOTE: Wrote checkRegEx (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Question 2.
+NOTE: Option TITLE2 changed to Medication matches ASPI?RIN.
+NOTE: PROC PRINT data=checkRegEx
+
+NOTE: PROC PRINT completed: 3 observations printed, 1 variables
+NOTE: DATA checkRegEx
+
+
+NOTE: Read 15 rows from omra_669.
+NOTE: Wrote checkRegEx (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Question 4.
+NOTE: Option TITLE2 changed to Medication matches RO..REM.
+NOTE: PROC PRINT data=checkRegEx
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: DATA checkRegEx
+
+
+NOTE: Read 15 rows from omra_669.
+NOTE: Wrote checkRegEx (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Question 6.
+NOTE: Option TITLE2 changed to Medication matches TRAZ.DONE.
+NOTE: PROC PRINT data=checkRegEx
+
+NOTE: PROC PRINT completed: 2 observations printed, 1 variables
+NOTE: DATA checkRegEx
+
+
+NOTE: Read 15 rows from omra_669.
+NOTE: Wrote checkRegEx (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Question 7.
+NOTE: Option TITLE2 changed to Medication matches PRIL$.
+NOTE: PROC PRINT data=checkRegEx
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: DATA checkRegEx
+
+
+NOTE: Read 15 rows from omra_669.
+NOTE: Wrote checkRegEx (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Question 9.
+NOTE: Option TITLE2 changed to Medication matches \d.*MG.
+NOTE: PROC PRINT data=checkRegEx
+
+NOTE: PROC PRINT completed: 5 observations printed, 1 variables
+MPRINT(REGEXMACRO):   data checkRegEx;
+MPRINT(REGEXMACRO):   set omra_669;
+MPRINT(REGEXMACRO):   retain testRegEx;
+MPRINT(REGEXMACRO):   if _N_=1 then do;
+MPRINT(REGEXMACRO):   testRegEx = prxparse("/\d{3COMMA}.*MG/");
+MPRINT(REGEXMACRO):   if missing(testRegEx)then do;
+MPRINT(REGEXMACRO):   putlog 'ERROR: regex is malformed';
+MPRINT(REGEXMACRO):   stop;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   end;
+MPRINT(REGEXMACRO):   if prxmatch(testRegEx, strip(omra1));
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title1 "Question 15. Find all medication values that include dosage information in MG and whose dosage is >=100";
+MPRINT(REGEXMACRO):   title2 "Medication matches \d{3COMMA}.*MG";
+MPRINT(REGEXMACRO):   proc print data=checkRegEx;
+MPRINT(REGEXMACRO):   var omra1;
+MPRINT(REGEXMACRO):   run;
+MPRINT(REGEXMACRO):   title;
+NOTE: DATA checkRegEx
+
+
+NOTE: Read 15 rows from omra_669.
+NOTE: Wrote checkRegEx (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Question 15. Find all medication values that include dosage information in MG and whose dosage is >=100.
+NOTE: Option TITLE2 changed to Medication matches \d{3,}.*MG.
+NOTE: PROC PRINT data=checkRegEx
+
+NOTE: PROC PRINT completed: 2 observations printed, 1 variables

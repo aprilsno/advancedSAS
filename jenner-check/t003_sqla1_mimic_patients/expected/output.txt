@@ -1,0 +1,88 @@
+                                     1a. All rows and columns in patients data set
+
+Row  gender  subject_id        dob        dod
+---  ------  ----------  ---------  ---------
+  1  F            10001  14MAR1921  02JUN2001
+  2  M            10002  22JUL1935
+  3  F            10003  09JAN1948  17NOV2019
+  4  M            10004  30OCT1929  05AUG1998
+  5  F            10005  11FEB1952
+  6  M            10006  03MAY1940  21DEC2015
+  7  F            10007  19SEP1933  08MAR2010
+  8  M            10008  27JUN1960
+  9  F            10009  05APR1925  12OCT1999
+ 10  M            10010  16DEC1945  30JUL2018
+                                 1b. Subject ID, gender, DOB, and DOD for all patients
+
+Row  subject_id  gender        dob        dod
+---  ----------  ------  ---------  ---------
+  1       10001  F       14MAR1921  02JUN2001
+  2       10002  M       22JUL1935
+  3       10003  F       09JAN1948  17NOV2019
+  4       10004  M       30OCT1929  05AUG1998
+  5       10005  F       11FEB1952
+  6       10006  M       03MAY1940  21DEC2015
+  7       10007  F       19SEP1933  08MAR2010
+  8       10008  M       27JUN1960
+  9       10009  F       05APR1925  12OCT1999
+ 10       10010  M       16DEC1945  30JUL2018
+                           1c. Subject ID, gender (w/ format), DOB, and DOD for all patients
+
+Row  subject_id  gender        dob        dod
+---  ----------  ------  ---------  ---------
+  1       10001  Female  14MAR1921  02JUN2001
+  2       10002  Male    22JUL1935
+  3       10003  Female  09JAN1948  17NOV2019
+  4       10004  Male    30OCT1929  05AUG1998
+  5       10005  Female  11FEB1952
+  6       10006  Male    03MAY1940  21DEC2015
+  7       10007  Female  19SEP1933  08MAR2010
+  8       10008  Male    27JUN1960
+  9       10009  Female  05APR1925  12OCT1999
+ 10       10010  Male    16DEC1945  30JUL2018
+                    1d. Subject ID, gender (w/ format), DOB, DOD, and age at death for all patients
+
+Row  subject_id  gender        dob        dod  Age at death
+---  ----------  ------  ---------  ---------  ------------
+  1       10001  Female  14MAR1921  02JUN2001            80
+  2       10002  Male    22JUL1935
+  3       10003  Female  09JAN1948  17NOV2019            71
+  4       10004  Male    30OCT1929  05AUG1998            68
+  5       10005  Female  11FEB1952
+  6       10006  Male    03MAY1940  21DEC2015            75
+  7       10007  Female  19SEP1933  08MAR2010            76
+  8       10008  Male    27JUN1960
+  9       10009  Female  05APR1925  12OCT1999            74
+ 10       10010  Male    16DEC1945  30JUL2018            72
+          1e. Subject ID, gender (w/ format), DOB, DOD, and age at death for patients <120 years old at death
+
+Row  subject_id  gender        dob        dod  Age at death
+---  ----------  ------  ---------  ---------  ------------
+  1       10001  Female  14MAR1921  02JUN2001            80
+  2       10003  Female  09JAN1948  17NOV2019            71
+  3       10004  Male    30OCT1929  05AUG1998            68
+  4       10006  Male    03MAY1940  21DEC2015            75
+  5       10007  Female  19SEP1933  08MAR2010            76
+  6       10009  Female  05APR1925  12OCT1999            74
+  7       10010  Male    16DEC1945  30JUL2018            72
+             1f. Subject ID, gender (w/ format), and age at death for male patients <120 years old at death
+
+Row  subject_id  gender  Age at death
+---  ----------  ------  ------------
+  1       10004  Male              68
+  2       10006  Male              75
+  3       10010  Male              72
+1g. Ordered list of subject ID, gender (w/ format), and age at death for male patients <120 years old at death by descending age
+
+Row  subject_id  gender  Age at death
+---  ----------  ------  ------------
+  1       10006  Male              75
+  2       10010  Male              72
+  3       10004  Male              68
+                    1h. Subject ID, gender (formatted), and age at death >=80 and <120 by subject ID
+
+
+  Obs  subject_id  gender  Age at death
+-----  ----------  ------  ------------
+    1       10001  Female            80
+

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T17:24:23.877500Z",
+  "_captured_run_id": "r_a842ddcc10274ad69c7a73a4a724482d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA icustays",
+    "NOTE: Processing inline DATALINES (15 lines)",
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: Wrote icustays (15 rows, 3 columns).",
+    "NOTE: PROC SQL"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

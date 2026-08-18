@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T17:37:31.645427Z",
+  "_captured_run_id": "r_d61cb86e5941470f8d6aa6cba2e94b22",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA cars2011",
+    "NOTE: Processing inline DATALINES (8 lines)",
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote cars2011 (8 rows, 3 columns).",
+    "NOTE: DATA _null_"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
